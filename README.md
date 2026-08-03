@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30653076/README.md)
-
 # Music Store Sales & Catalog Analysis (SQL)
 
 SQL analysis of a digital music store's sales, catalog, and customer
